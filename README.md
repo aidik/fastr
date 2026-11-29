@@ -199,6 +199,8 @@ Accepts bare event objects or `["EVENT", {...}]` envelopes, because the world is
 | `FASTR_SELF` | unset | NIP-11 `self`: the relay's own pubkey, as `npub1...` or 64-char hex |
 | `FASTR_CONTACT` | admin npub | NIP-11 `contact` (e.g. `mailto:`, URL, npub). Defaults to `FASTR_PUBKEY` encoded as an `npub1...`; set to empty to omit |
 | `FASTR_ICON` | `<relay url>/icon.png` | NIP-11 icon URL; the relay serves a built-in icon at `/icon.png`. Set to empty to omit |
+| `FASTR_BANNER` | `<relay url>/banner.png` | NIP-11 banner URL; the relay serves a built-in banner at `/banner.png`. Set to empty to omit |
+| `FASTR_TOS_URL` | `<relay url>/tos.txt` | NIP-11 `terms_of_service` URL; the relay serves its ToS at `/tos.txt` (override the text with `FASTR_TOS_FILE`). Set to empty to omit |
 | `FASTR_SOFTWARE` | `https://github.com/arx-ccn/fastr` | NIP-11 `software` URL. Set to empty to omit the field |
 | `FASTR_VERSION` | build version | NIP-11 `version` string. Set to empty to omit the field |
 
